@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-16T17:30:04+00:00",
+  "checkedAt": "2026-12-17T13:40:13+00:00",
   "quotes": {
     "etf": {
-      "value": 85.0,
-      "currency": "TWD",
-      "date": "2026-12-15",
-      "source": "臺灣證券交易所收盤資料",
-      "url": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL",
-      "fetchedAt": "2026-12-16T17:30:04+00:00"
-    },
-    "spy": {
-      "value": 688.57,
-      "currency": "USD",
-      "date": "2026-12-15",
-      "source": "Yahoo Finance 日線收盤價",
-      "url": "https://finance.yahoo.com/quote/SPY/history/",
-      "fetchedAt": "2026-12-16T17:30:04+00:00"
-    },
-    "fx": {
-      "value": 33.118378,
+      "value": 86.5,
       "currency": "TWD",
       "date": "2026-12-16",
+      "source": "臺灣證券交易所收盤資料",
+      "url": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL",
+      "fetchedAt": "2026-12-17T13:40:13+00:00"
+    },
+    "spy": {
+      "value": 696.15,
+      "currency": "USD",
+      "date": "2026-12-16",
+      "source": "Yahoo Finance 日線收盤價",
+      "url": "https://finance.yahoo.com/quote/SPY/history/",
+      "fetchedAt": "2026-12-17T13:40:13+00:00"
+    },
+    "fx": {
+      "value": 33.089669,
+      "currency": "TWD",
+      "date": "2026-12-17",
       "source": "ExchangeRate-API 美元參考匯率",
       "url": "https://www.exchangerate-api.com/",
-      "fetchedAt": "2026-12-16T17:30:04+00:00"
+      "fetchedAt": "2026-12-17T13:40:13+00:00"
     }
   },
   "errors": {}
